@@ -5,8 +5,9 @@ _PalletTownOakHeyWaitDontGoOutText::
 
 _PalletTownOakItsUnsafeText::
 	text "OAK: It's unsafe!"
-	line "Wild #MON live"
-	cont "in tall grass!"
+	line "Feral #MON and"
+	cont "raiders roam"
+	cont "the grass!"
 
 	para "You need your own"
 	line "#MON for your"
@@ -23,11 +24,11 @@ _PalletTownGirlText::
 
 	para "When they get"
 	line "strong, they can"
-	cont "protect me!"
+	cont "guard our camp!"
 	done
 
 _PalletTownFisherText::
-	text "Technology is"
+	text "Scrap tech is"
 	line "incredible!"
 
 	para "You can now store"

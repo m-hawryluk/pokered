@@ -1694,18 +1694,19 @@ _LinkCanceledText::
 	done
 
 _OakSpeechText1::
-	text "Hello there!"
+	text "Hey, survivor."
 	line "Welcome to the"
-	cont "world of #MON!"
+	cont "ruins of KANTO!"
 
 	para "My name is OAK!"
 	line "People call me"
-	cont "the #MON PROF!"
+	cont "the WASTELAND"
+	cont "PROF!"
 	prompt
 
 _OakSpeechText2A::
-	text "This world is"
-	line "inhabited by"
+	text "These badlands"
+	line "are inhabited by"
 	cont "creatures called"
 	cont "#MON!@"
 	text_end
@@ -1713,15 +1714,16 @@ _OakSpeechText2A::
 _OakSpeechText2B::
 	text_start
 
-	para "For some people,"
-	line "#MON are"
-	cont "pets. Others use"
-	cont "them for fights."
+	para "Some people and"
+	line "#MON rebuild"
+	cont "together. Others"
+	cont "raid to survive."
 
 	para "Myself..."
 
-	para "I study #MON"
-	line "as a profession."
+	para "I study how"
+	line "#MON and people"
+	cont "can endure."
 	prompt
 
 _IntroducePlayerText::
@@ -1742,14 +1744,15 @@ _IntroduceRivalText::
 _OakSpeechText3::
 	text "<PLAYER>!"
 
-	para "Your very own"
-	line "#MON legend is"
+	para "Your own"
+	line "survivor story is"
 	cont "about to unfold!"
 
-	para "A world of dreams"
-	line "and adventures"
+	para "Scavenge, battle,"
+	line "and forge hope"
 	cont "with #MON"
-	cont "awaits! Let's go!"
+	cont "in the ashes!"
+	cont "Let's go!"
 	done
 
 _DoYouWantToNicknameText::

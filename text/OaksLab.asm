@@ -109,9 +109,10 @@ _OaksLabOak1ParcelThanksText::
 	done
 
 _OaksLabOak1PokemonAroundTheWorldText::
-	text "#MON around the"
-	line "world wait for"
-	cont "you, <PLAYER>!"
+	text "#MON across the"
+	line "wasteland wait"
+	cont "for you,"
+	cont "<PLAYER>!"
 	done
 
 _OaksLabOak1ReceivedPokeballsText::
